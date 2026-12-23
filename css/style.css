@@ -1,0 +1,9 @@
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+.hero { background: #fff7ed; }
+.btn-accent, .btn-accent:hover, .btn-accent:focus { background: #c2410c; color: #fff; min-height: 44px; }
+.btn-accent:hover { background: #9a3412; }
+.banner { background: #9a3412; color: #fff; }
+.num, .avatar { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 50%; background: #9a3412; color: #fff; font-weight: 700; }
+.stars { color: #b45309; }
+.featured { border: 3px solid #c2410c; }
+.badge-top { color: #9a3412; font-weight: 700; }
